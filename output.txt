@@ -1,0 +1,25 @@
+=== TSPLIB/pcb1173.tsp ===
+Do dai ngan nhat tim duoc lan 1: 56920
+So the he: 76
+Do dai ngan nhat tim duoc lan 2: 56898
+So the he: 75
+Do dai ngan nhat tim duoc lan 3: 56943
+So the he: 66
+Do dai ngan nhat tim duoc lan 4: 56936
+So the he: 66
+Do dai ngan nhat tim duoc lan 5: 56894
+So the he: 64
+Do dai ngan nhat tim duoc lan 6: 56939
+So the he: 69
+Do dai ngan nhat tim duoc lan 7: 56902
+So the he: 68
+Do dai ngan nhat tim duoc lan 8: 56900
+So the he: 75
+Do dai ngan nhat tim duoc lan 9: 56925
+So the he: 79
+Do dai ngan nhat tim duoc lan 10: 56965
+So the he: 83
+Trung binh do dai: 56922.2
+Trung binh the he: 72.1
+=== TSPLIB/pcb1173.tsp ===
+

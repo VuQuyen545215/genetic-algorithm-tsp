@@ -1,0 +1,624 @@
+=== TSPLIB/eil51.tsp ===
+Do dai ngan nhat tim duoc lan 1: 426
+So the he: 5
+Do dai ngan nhat tim duoc lan 2: 427
+So the he: 4
+Do dai ngan nhat tim duoc lan 3: 426
+So the he: 8
+Do dai ngan nhat tim duoc lan 4: 428
+So the he: 5
+Do dai ngan nhat tim duoc lan 5: 426
+So the he: 6
+Do dai ngan nhat tim duoc lan 6: 426
+So the he: 5
+Do dai ngan nhat tim duoc lan 7: 426
+So the he: 5
+Do dai ngan nhat tim duoc lan 8: 426
+So the he: 7
+Do dai ngan nhat tim duoc lan 9: 426
+So the he: 6
+Do dai ngan nhat tim duoc lan 10: 426
+So the he: 6
+Trung binh do dai: 426.3
+Trung binh the he: 5.7
+=== TSPLIB/eil51.tsp ===
+
+=== TSPLIB/berlin52.tsp ===
+Do dai ngan nhat tim duoc lan 1: 7542
+So the he: 5
+Do dai ngan nhat tim duoc lan 2: 7542
+So the he: 5
+Do dai ngan nhat tim duoc lan 3: 7542
+So the he: 6
+Do dai ngan nhat tim duoc lan 4: 7542
+So the he: 5
+Do dai ngan nhat tim duoc lan 5: 7542
+So the he: 5
+Do dai ngan nhat tim duoc lan 6: 7542
+So the he: 4
+Do dai ngan nhat tim duoc lan 7: 7542
+So the he: 4
+Do dai ngan nhat tim duoc lan 8: 7542
+So the he: 4
+Do dai ngan nhat tim duoc lan 9: 7542
+So the he: 6
+Do dai ngan nhat tim duoc lan 10: 7542
+So the he: 4
+Trung binh do dai: 7542
+Trung binh the he: 4.8
+=== TSPLIB/berlin52.tsp ===
+
+=== TSPLIB/eil76.tsp ===
+Do dai ngan nhat tim duoc lan 1: 538
+So the he: 6
+Do dai ngan nhat tim duoc lan 2: 538
+So the he: 7
+Do dai ngan nhat tim duoc lan 3: 538
+So the he: 6
+Do dai ngan nhat tim duoc lan 4: 538
+So the he: 6
+Do dai ngan nhat tim duoc lan 5: 538
+So the he: 6
+Do dai ngan nhat tim duoc lan 6: 538
+So the he: 7
+Do dai ngan nhat tim duoc lan 7: 538
+So the he: 7
+Do dai ngan nhat tim duoc lan 8: 539
+So the he: 9
+Do dai ngan nhat tim duoc lan 9: 538
+So the he: 6
+Do dai ngan nhat tim duoc lan 10: 538
+So the he: 7
+Trung binh do dai: 538.1
+Trung binh the he: 6.7
+=== TSPLIB/eil76.tsp ===
+
+=== TSPLIB/eil101.tsp ===
+Do dai ngan nhat tim duoc lan 1: 629
+So the he: 8
+Do dai ngan nhat tim duoc lan 2: 629
+So the he: 8
+Do dai ngan nhat tim duoc lan 3: 629
+So the he: 8
+Do dai ngan nhat tim duoc lan 4: 629
+So the he: 6
+Do dai ngan nhat tim duoc lan 5: 629
+So the he: 8
+Do dai ngan nhat tim duoc lan 6: 629
+So the he: 7
+Do dai ngan nhat tim duoc lan 7: 629
+So the he: 7
+Do dai ngan nhat tim duoc lan 8: 629
+So the he: 6
+Do dai ngan nhat tim duoc lan 9: 629
+So the he: 7
+Do dai ngan nhat tim duoc lan 10: 629
+So the he: 7
+Trung binh do dai: 629
+Trung binh the he: 7.2
+=== TSPLIB/eil101.tsp ===
+
+=== TSPLIB/kroA100.tsp ===
+Do dai ngan nhat tim duoc lan 1: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 2: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 3: 21282
+So the he: 6
+Do dai ngan nhat tim duoc lan 4: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 5: 21282
+So the he: 6
+Do dai ngan nhat tim duoc lan 6: 21295
+So the he: 7
+Do dai ngan nhat tim duoc lan 7: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 8: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 9: 21282
+So the he: 7
+Do dai ngan nhat tim duoc lan 10: 21282
+So the he: 7
+Trung binh do dai: 21283.3
+Trung binh the he: 6.8
+=== TSPLIB/kroA100.tsp ===
+
+=== TSPLIB/bier127.tsp ===
+Do dai ngan nhat tim duoc lan 1: 118282
+So the he: 9
+Do dai ngan nhat tim duoc lan 2: 118282
+So the he: 8
+Do dai ngan nhat tim duoc lan 3: 118413
+So the he: 11
+Do dai ngan nhat tim duoc lan 4: 118282
+So the he: 8
+Do dai ngan nhat tim duoc lan 5: 118490
+So the he: 11
+Do dai ngan nhat tim duoc lan 6: 118282
+So the he: 10
+Do dai ngan nhat tim duoc lan 7: 118282
+So the he: 8
+Do dai ngan nhat tim duoc lan 8: 118282
+So the he: 9
+Do dai ngan nhat tim duoc lan 9: 118282
+So the he: 9
+Do dai ngan nhat tim duoc lan 10: 118476
+So the he: 12
+Trung binh do dai: 118335
+Trung binh the he: 9.5
+=== TSPLIB/bier127.tsp ===
+
+=== TSPLIB/ch130.tsp ===
+Do dai ngan nhat tim duoc lan 1: 6110
+So the he: 9
+Do dai ngan nhat tim duoc lan 2: 6127
+So the he: 11
+Do dai ngan nhat tim duoc lan 3: 6110
+So the he: 8
+Do dai ngan nhat tim duoc lan 4: 6110
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 6110
+So the he: 9
+Do dai ngan nhat tim duoc lan 6: 6110
+So the he: 10
+Do dai ngan nhat tim duoc lan 7: 6115
+So the he: 10
+Do dai ngan nhat tim duoc lan 8: 6110
+So the he: 9
+Do dai ngan nhat tim duoc lan 9: 6110
+So the he: 11
+Do dai ngan nhat tim duoc lan 10: 6110
+So the he: 10
+Trung binh do dai: 6112.2
+Trung binh the he: 9.6
+=== TSPLIB/ch130.tsp ===
+
+=== TSPLIB/ch150.tsp ===
+Do dai ngan nhat tim duoc lan 1: 6528
+So the he: 10
+Do dai ngan nhat tim duoc lan 2: 6528
+So the he: 9
+Do dai ngan nhat tim duoc lan 3: 6532
+So the he: 15
+Do dai ngan nhat tim duoc lan 4: 6528
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 6528
+So the he: 8
+Do dai ngan nhat tim duoc lan 6: 6528
+So the he: 8
+Do dai ngan nhat tim duoc lan 7: 6528
+So the he: 10
+Do dai ngan nhat tim duoc lan 8: 6533
+So the he: 9
+Do dai ngan nhat tim duoc lan 9: 6528
+So the he: 11
+Do dai ngan nhat tim duoc lan 10: 6549
+So the he: 11
+Trung binh do dai: 6531
+Trung binh the he: 10
+=== TSPLIB/ch150.tsp ===
+
+=== TSPLIB/d198.tsp ===
+Do dai ngan nhat tim duoc lan 1: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 2: 15780
+So the he: 8
+Do dai ngan nhat tim duoc lan 3: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 4: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 6: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 7: 15780
+So the he: 11
+Do dai ngan nhat tim duoc lan 8: 15780
+So the he: 10
+Do dai ngan nhat tim duoc lan 9: 15780
+So the he: 9
+Do dai ngan nhat tim duoc lan 10: 15780
+So the he: 9
+Trung binh do dai: 15780
+Trung binh the he: 9.2
+=== TSPLIB/d198.tsp ===
+
+=== TSPLIB/kroA150.tsp ===
+Do dai ngan nhat tim duoc lan 1: 26525
+So the he: 11
+Do dai ngan nhat tim duoc lan 2: 26524
+So the he: 9
+Do dai ngan nhat tim duoc lan 3: 26550
+So the he: 10
+Do dai ngan nhat tim duoc lan 4: 26525
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 26525
+So the he: 10
+Do dai ngan nhat tim duoc lan 6: 26525
+So the he: 11
+Do dai ngan nhat tim duoc lan 7: 26524
+So the he: 11
+Do dai ngan nhat tim duoc lan 8: 26579
+So the he: 11
+Do dai ngan nhat tim duoc lan 9: 26524
+So the he: 10
+Do dai ngan nhat tim duoc lan 10: 26525
+So the he: 11
+Trung binh do dai: 26532.6
+Trung binh the he: 10.3
+=== TSPLIB/kroA150.tsp ===
+
+=== TSPLIB/kroA200.tsp ===
+Do dai ngan nhat tim duoc lan 1: 29368
+So the he: 10
+Do dai ngan nhat tim duoc lan 2: 29368
+So the he: 10
+Do dai ngan nhat tim duoc lan 3: 29368
+So the he: 9
+Do dai ngan nhat tim duoc lan 4: 29368
+So the he: 10
+Do dai ngan nhat tim duoc lan 5: 29368
+So the he: 9
+Do dai ngan nhat tim duoc lan 6: 29368
+So the he: 10
+Do dai ngan nhat tim duoc lan 7: 29368
+So the he: 9
+Do dai ngan nhat tim duoc lan 8: 29368
+So the he: 10
+Do dai ngan nhat tim duoc lan 9: 29368
+So the he: 11
+Do dai ngan nhat tim duoc lan 10: 29368
+So the he: 10
+Trung binh do dai: 29368
+Trung binh the he: 9.8
+=== TSPLIB/kroA200.tsp ===
+
+=== TSPLIB/kroB200.tsp ===
+Do dai ngan nhat tim duoc lan 1: 29437
+So the he: 10
+Do dai ngan nhat tim duoc lan 2: 29437
+So the he: 10
+Do dai ngan nhat tim duoc lan 3: 29437
+So the he: 11
+Do dai ngan nhat tim duoc lan 4: 29437
+So the he: 11
+Do dai ngan nhat tim duoc lan 5: 29437
+So the he: 11
+Do dai ngan nhat tim duoc lan 6: 29437
+So the he: 10
+Do dai ngan nhat tim duoc lan 7: 29437
+So the he: 10
+Do dai ngan nhat tim duoc lan 8: 29437
+So the he: 9
+Do dai ngan nhat tim duoc lan 9: 29445
+So the he: 11
+Do dai ngan nhat tim duoc lan 10: 29437
+So the he: 12
+Trung binh do dai: 29437.8
+Trung binh the he: 10.5
+=== TSPLIB/kroB200.tsp ===
+
+=== TSPLIB/pr226.tsp ===
+Do dai ngan nhat tim duoc lan 1: 80369
+So the he: 8
+Do dai ngan nhat tim duoc lan 2: 80369
+So the he: 8
+Do dai ngan nhat tim duoc lan 3: 80369
+So the he: 8
+Do dai ngan nhat tim duoc lan 4: 80369
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 80369
+So the he: 8
+Do dai ngan nhat tim duoc lan 6: 80369
+So the he: 9
+Do dai ngan nhat tim duoc lan 7: 80369
+So the he: 7
+Do dai ngan nhat tim duoc lan 8: 80369
+So the he: 10
+Do dai ngan nhat tim duoc lan 9: 80369
+So the he: 8
+Do dai ngan nhat tim duoc lan 10: 80369
+So the he: 8
+Trung binh do dai: 80369
+Trung binh the he: 8.3
+=== TSPLIB/pr226.tsp ===
+
+=== TSPLIB/pr264.tsp ===
+Do dai ngan nhat tim duoc lan 1: 49135
+So the he: 9
+Do dai ngan nhat tim duoc lan 2: 49135
+So the he: 8
+Do dai ngan nhat tim duoc lan 3: 49135
+So the he: 9
+Do dai ngan nhat tim duoc lan 4: 49135
+So the he: 9
+Do dai ngan nhat tim duoc lan 5: 49135
+So the he: 9
+Do dai ngan nhat tim duoc lan 6: 49135
+So the he: 8
+Do dai ngan nhat tim duoc lan 7: 49135
+So the he: 8
+Do dai ngan nhat tim duoc lan 8: 49135
+So the he: 8
+Do dai ngan nhat tim duoc lan 9: 49135
+So the he: 8
+Do dai ngan nhat tim duoc lan 10: 49135
+So the he: 9
+Trung binh do dai: 49135
+Trung binh the he: 8.5
+=== TSPLIB/pr264.tsp ===
+
+=== TSPLIB/pr299.tsp ===
+Do dai ngan nhat tim duoc lan 1: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 2: 48191
+So the he: 13
+Do dai ngan nhat tim duoc lan 3: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 4: 48191
+So the he: 12
+Do dai ngan nhat tim duoc lan 5: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 6: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 7: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 8: 48191
+So the he: 12
+Do dai ngan nhat tim duoc lan 9: 48191
+So the he: 11
+Do dai ngan nhat tim duoc lan 10: 48191
+So the he: 12
+Trung binh do dai: 48191
+Trung binh the he: 11.5
+=== TSPLIB/pr299.tsp ===
+
+=== TSPLIB/lin318.tsp ===
+Do dai ngan nhat tim duoc lan 1: 42040
+So the he: 15
+Do dai ngan nhat tim duoc lan 2: 42029
+So the he: 13
+Do dai ngan nhat tim duoc lan 3: 42029
+So the he: 14
+Do dai ngan nhat tim duoc lan 4: 42029
+So the he: 13
+Do dai ngan nhat tim duoc lan 5: 42029
+So the he: 13
+Do dai ngan nhat tim duoc lan 6: 42029
+So the he: 17
+Do dai ngan nhat tim duoc lan 7: 42029
+So the he: 15
+Do dai ngan nhat tim duoc lan 8: 42029
+So the he: 17
+Do dai ngan nhat tim duoc lan 9: 42029
+So the he: 17
+Do dai ngan nhat tim duoc lan 10: 42029
+So the he: 13
+Trung binh do dai: 42030.1
+Trung binh the he: 14.7
+=== TSPLIB/lin318.tsp ===
+
+=== TSPLIB/d493.tsp ===
+Do dai ngan nhat tim duoc lan 1: 35004
+So the he: 18
+Do dai ngan nhat tim duoc lan 2: 35002
+So the he: 19
+Do dai ngan nhat tim duoc lan 3: 35002
+So the he: 21
+Do dai ngan nhat tim duoc lan 4: 35002
+So the he: 19
+Do dai ngan nhat tim duoc lan 5: 35002
+So the he: 19
+Do dai ngan nhat tim duoc lan 6: 35002
+So the he: 17
+Do dai ngan nhat tim duoc lan 7: 35002
+So the he: 20
+Do dai ngan nhat tim duoc lan 8: 35002
+So the he: 19
+Do dai ngan nhat tim duoc lan 9: 35003
+So the he: 21
+Do dai ngan nhat tim duoc lan 10: 35002
+So the he: 18
+Trung binh do dai: 35002.3
+Trung binh the he: 19.1
+=== TSPLIB/d493.tsp ===
+
+=== TSPLIB/d657.tsp ===
+Do dai ngan nhat tim duoc lan 1: 48913
+So the he: 18
+Do dai ngan nhat tim duoc lan 2: 48913
+So the he: 20
+Do dai ngan nhat tim duoc lan 3: 48913
+So the he: 19
+Do dai ngan nhat tim duoc lan 4: 48913
+So the he: 23
+Do dai ngan nhat tim duoc lan 5: 48916
+So the he: 20
+Do dai ngan nhat tim duoc lan 6: 48913
+So the he: 23
+Do dai ngan nhat tim duoc lan 7: 48913
+So the he: 20
+Do dai ngan nhat tim duoc lan 8: 48914
+So the he: 22
+Do dai ngan nhat tim duoc lan 9: 48916
+So the he: 18
+Do dai ngan nhat tim duoc lan 10: 48913
+So the he: 19
+Trung binh do dai: 48913.7
+Trung binh the he: 20.2
+=== TSPLIB/d657.tsp ===
+
+=== TSPLIB/fl417.tsp ===
+Do dai ngan nhat tim duoc lan 1: 11861
+So the he: 13
+Do dai ngan nhat tim duoc lan 2: 11861
+So the he: 13
+Do dai ngan nhat tim duoc lan 3: 11861
+So the he: 12
+Do dai ngan nhat tim duoc lan 4: 11861
+So the he: 11
+Do dai ngan nhat tim duoc lan 5: 11861
+So the he: 12
+Do dai ngan nhat tim duoc lan 6: 11861
+So the he: 13
+Do dai ngan nhat tim duoc lan 7: 11861
+So the he: 12
+Do dai ngan nhat tim duoc lan 8: 11861
+So the he: 11
+Do dai ngan nhat tim duoc lan 9: 11861
+So the he: 12
+Do dai ngan nhat tim duoc lan 10: 11861
+So the he: 13
+Trung binh do dai: 11861
+Trung binh the he: 12.2
+=== TSPLIB/fl417.tsp ===
+
+=== TSPLIB/pcb442.tsp ===
+Do dai ngan nhat tim duoc lan 1: 50778
+So the he: 14
+Do dai ngan nhat tim duoc lan 2: 50778
+So the he: 14
+Do dai ngan nhat tim duoc lan 3: 50778
+So the he: 15
+Do dai ngan nhat tim duoc lan 4: 50778
+So the he: 14
+Do dai ngan nhat tim duoc lan 5: 50778
+So the he: 13
+Do dai ngan nhat tim duoc lan 6: 50791
+So the he: 18
+Do dai ngan nhat tim duoc lan 7: 50778
+So the he: 14
+Do dai ngan nhat tim duoc lan 8: 50778
+So the he: 15
+Do dai ngan nhat tim duoc lan 9: 50778
+So the he: 14
+Do dai ngan nhat tim duoc lan 10: 50790
+So the he: 14
+Trung binh do dai: 50780.5
+Trung binh the he: 14.5
+=== TSPLIB/pcb442.tsp ===
+
+=== TSPLIB/p654.tsp ===
+Do dai ngan nhat tim duoc lan 1: 34643
+So the he: 12
+Do dai ngan nhat tim duoc lan 2: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 3: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 4: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 5: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 6: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 7: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 8: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 9: 34643
+So the he: 13
+Do dai ngan nhat tim duoc lan 10: 34643
+So the he: 13
+Trung binh do dai: 34643
+Trung binh the he: 12.9
+=== TSPLIB/p654.tsp ===
+
+=== TSPLIB/pcb1173.tsp ===
+Do dai ngan nhat tim duoc lan 1: 56892
+So the he: 26
+Do dai ngan nhat tim duoc lan 2: 56892
+So the he: 26
+Do dai ngan nhat tim duoc lan 3: 56892
+So the he: 28
+Do dai ngan nhat tim duoc lan 4: 56897
+So the he: 24
+Do dai ngan nhat tim duoc lan 5: 56892
+So the he: 27
+Do dai ngan nhat tim duoc lan 6: 56897
+So the he: 27
+Do dai ngan nhat tim duoc lan 7: 56897
+So the he: 25
+Do dai ngan nhat tim duoc lan 8: 56892
+So the he: 28
+Do dai ngan nhat tim duoc lan 9: 56892
+So the he: 28
+Do dai ngan nhat tim duoc lan 10: 56892
+So the he: 29
+Trung binh do dai: 56893.5
+Trung binh the he: 26.8
+=== TSPLIB/pcb1173.tsp ===
+
+=== TSPLIB/fl1400.tsp ===
+Do dai ngan nhat tim duoc lan 1: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 2: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 3: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 4: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 5: 20127
+So the he: 16
+Do dai ngan nhat tim duoc lan 6: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 7: 20127
+So the he: 18
+Do dai ngan nhat tim duoc lan 8: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 9: 20127
+So the he: 17
+Do dai ngan nhat tim duoc lan 10: 20127
+So the he: 18
+Trung binh do dai: 20127
+Trung binh the he: 17.1
+=== TSPLIB/fl1400.tsp ===
+
+=== TSPLIB/fl1577.tsp ===
+Do dai ngan nhat tim duoc lan 1: 22263
+So the he: 24
+Do dai ngan nhat tim duoc lan 2: 22249
+So the he: 23
+Do dai ngan nhat tim duoc lan 3: 22254
+So the he: 22
+Do dai ngan nhat tim duoc lan 4: 22249
+So the he: 24
+Do dai ngan nhat tim duoc lan 5: 22249
+So the he: 23
+Do dai ngan nhat tim duoc lan 6: 22254
+So the he: 22
+Do dai ngan nhat tim duoc lan 7: 22249
+So the he: 24
+Do dai ngan nhat tim duoc lan 8: 22254
+So the he: 23
+Do dai ngan nhat tim duoc lan 9: 22249
+So the he: 22
+Do dai ngan nhat tim duoc lan 10: 22251
+So the he: 24
+Trung binh do dai: 22252.1
+Trung binh the he: 23.1
+=== TSPLIB/fl1577.tsp ===
+
+=== TSPLIB/dsj1000.tsp ===
+Do dai ngan nhat tim duoc lan 1: 18659930
+So the he: 25
+Do dai ngan nhat tim duoc lan 2: 18659688
+So the he: 28
+Do dai ngan nhat tim duoc lan 3: 18659688
+So the he: 29
+Do dai ngan nhat tim duoc lan 4: 18659930
+So the he: 23
+Do dai ngan nhat tim duoc lan 5: 18659688
+So the he: 29
+Do dai ngan nhat tim duoc lan 6: 18659688
+So the he: 27
+Do dai ngan nhat tim duoc lan 7: 18660269
+So the he: 26
+Do dai ngan nhat tim duoc lan 8: 18660027
+So the he: 26
+Do dai ngan nhat tim duoc lan 9: 18659930
+So the he: 23
+Do dai ngan nhat tim duoc lan 10: 18659688
+So the he: 29
+Trung binh do dai: 1.86599e+07
+Trung binh the he: 26.5
+=== TSPLIB/dsj1000.tsp ===
